@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "publicUrl": "https://patchtester.leading.name/",
+  "brand": {
+    "name": "Patch Lab",
+    "title": "Patch Tester · Joomla Playground",
+    "description": "Fetch Joomla pull requests, test a change in your browser and revert it with Patch Tester.",
+    "productLabel": "PATCH LAB",
+    "logo": "assets/logo.svg",
+    "favicon": "assets/logo.svg",
+    "footer": {
+      "company": "Patch Lab",
+      "url": "https://github.com/leading-playground/patchtester/tree/main/site#readme",
+      "credit": "· Independent Patch Tester demo. Choose Fetch Data to load Joomla pull requests."
+    },
+    "colors": {
+      "dark": {
+        "header-start": "#0d2338",
+        "header-end": "#0d3c49",
+        "focus": "#74f6de"
+      },
+      "light": {
+        "header-start": "#eef6ff",
+        "header-end": "#ddf5ee",
+        "focus": "#0a5660"
+      }
+    }
+  },
+  "features": {
+    "launchMedia": false,
+    "deployments": false,
+    "editor": false,
+    "database": false,
+    "settings": false,
+    "repositoryLinks": false,
+    "guides": false,
+    "backups": false,
+    "upload": false,
+    "download": false,
+    "credentials": false,
+    "share": false,
+    "mail": false,
+    "phpVersion": false,
+    "joomlaVersion": false,
+    "phpSettings": false
+  },
+  "defaults": {
+    "phpVersion": "8.4",
+    "immediate": true,
+    "toolbarReset": true
+  }
+}
