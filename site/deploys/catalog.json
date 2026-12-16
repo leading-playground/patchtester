@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "default": "patchtester",
+  "deploys": [
+    {
+      "id": "patchtester",
+      "title": "Patch Tester",
+      "file": "./patchtester.json",
+      "joomla": [
+        "6"
+      ]
+    }
+  ]
+}
