@@ -1,0 +1,10 @@
+{
+  "placement": "both",
+  "extensions": [
+    {
+      "deploy": "patchtester",
+      "index": 0,
+      "name": "Patch Tester"
+    }
+  ]
+}
